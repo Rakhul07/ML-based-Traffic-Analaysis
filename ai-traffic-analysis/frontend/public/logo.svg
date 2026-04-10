@@ -1,0 +1,29 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="frame" x1="18" y1="16" x2="112" y2="112" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#C4B5FD"/>
+    </linearGradient>
+    <linearGradient id="road" x1="42" y1="32" x2="86" y2="104" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#DDD6FE"/>
+    </linearGradient>
+    <linearGradient id="pulse" x1="66" y1="22" x2="104" y2="54" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#7C3AED"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="14" y="14" width="100" height="100" rx="28" fill="#171529"/>
+  <rect x="16.5" y="16.5" width="95" height="95" rx="25.5" stroke="url(#frame)" stroke-width="5"/>
+
+  <path d="M64 29L88 42V66C88 82.8 77.9 97.8 64 103C50.1 97.8 40 82.8 40 66V42L64 29Z" fill="url(#road)" fill-opacity="0.16"/>
+
+  <path d="M58.2 44.5L52 91.5H61.8L64 70.8L66.2 91.5H76L69.8 44.5H58.2Z" fill="url(#road)"/>
+  <path d="M64 43V92" stroke="#211C3B" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="8 7"/>
+
+  <path d="M80.5 33C88.7 34.6 95.1 41 96.8 49.2" stroke="url(#pulse)" stroke-width="5" stroke-linecap="round"/>
+  <path d="M73.5 26C85.7 28.1 95.9 38.3 98 50.5" stroke="url(#pulse)" stroke-width="3.5" stroke-linecap="round" opacity="0.72"/>
+
+  <circle cx="86.5" cy="42.5" r="4.5" fill="#DDD6FE"/>
+</svg>
